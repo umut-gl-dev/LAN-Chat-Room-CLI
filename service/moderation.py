@@ -1,0 +1,1 @@
+# kick ban vb. işlemler burada yapılacak daha sonra bu kısım bölünebilir

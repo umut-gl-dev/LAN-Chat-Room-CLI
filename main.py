@@ -1,5 +1,5 @@
 import server
-import client
+import model.client
 
 def main():
     pass
